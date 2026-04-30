@@ -13,33 +13,33 @@ export default function HomeScreen() {
       headerBackgroundColor={{ light: '#000000', dark: '#00c3ff' }}
       headerImage={
         <Image
-          source={require('@/assets/images/partial-react-logo.png')}
+          source={require('@/assets/images/jackson.png')}
           style={styles.reactLogo}
         />
       }>
       <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome</ThemedText>
-        <HelloWave />
+        <ThemedText type="title">Jackson Storm 🏎️</ThemedText>
+       
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
+        <ThemedText type="subtitle">Description</ThemedText>
         <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> to see changes.
-          Press{' '}
+          <ThemedText type="defaultSemiBold">Jackson Storm is the primary antagonist in the 2017 Disney•Pixar film Cars 3, serving as the poster child for the "Next-Gen" racers who redefine the Piston Cup circuit. He is characterized as a young, arrogant prodigy who prioritizes technological efficiency over the sport's traditions.</ThemedText> 
+         
           <ThemedText type="defaultSemiBold">
             {Platform.select({
               ios: 'cmd + d',
-              android: 'cmd + m',
+              android: '',
               web: 'F12',
-            })}
+                          })}
           </ThemedText>{' '}
-          to open developer tools.
+          
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
         <Link href="/modal">
           <Link.Trigger>
-            <ThemedText type="subtitle">Step 2: Explore</ThemedText>
+            <ThemedText type="subtitle"></ThemedText>
           </Link.Trigger>
           <Link.Preview />
           <Link.Menu>
@@ -59,20 +59,9 @@ export default function HomeScreen() {
             </Link.Menu>
           </Link.Menu>
         </Link>
-
-        <ThemedText>
-          {`Tap the Explore tab to learn more about what's included in this starter app.`}
-        </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
-        <ThemedText>
-          {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
-        </ThemedText>
+       
       </ThemedView>
     </ParallaxScrollView>
   );
